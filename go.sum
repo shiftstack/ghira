@@ -1,5 +1,5 @@
-github.com/andygrunwald/go-jira v1.17.0 h1:bbu5H676l6MaNcV6A7VDIAjIOQVgzNGEhNAwNI/Cjgo=
-github.com/andygrunwald/go-jira v1.17.0/go.mod h1:tiZsPUu9824bwcI2BUXatE4hJbs9rUOif0nv1lkq1hQ=
+github.com/andygrunwald/go-jira v1.17.3 h1:KpIxUjTtKGGKqiyNLbuQdAha0qylr3reEBJ1y7j4pbE=
+github.com/andygrunwald/go-jira v1.17.3/go.mod h1:tiZsPUu9824bwcI2BUXatE4hJbs9rUOif0nv1lkq1hQ=
 github.com/fatih/structs v1.1.0 h1:Q7juDM0QtcnhCpeyLGQKyg4TOIghuNXrkL32pHAUMxo=
 github.com/fatih/structs v1.1.0/go.mod h1:9NiDSp5zOcgEDl+j00MP/WkGVPOlPRLejGD8Ga6PJ7M=
 github.com/golang-jwt/jwt/v4 v4.5.2 h1:YtQM7lnr8iZ+j5q71MGKkNw9Mn7AjHM68uc9g5fXeUI=
@@ -11,8 +11,6 @@ github.com/google/go-querystring v1.1.0 h1:AnCroh3fv4ZBgVIf1Iwtovgjaw/GiKJo8M8yD
 github.com/google/go-querystring v1.1.0/go.mod h1:Kcdr2DB4koayq7X8pmAG4sNG59So17icRSOU623lUBU=
 github.com/pkg/errors v0.9.1 h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=
 github.com/pkg/errors v0.9.1/go.mod h1:bwawxfHBFNV+L2hUp1rHADufV3IMtnDRdf1r5NINEl0=
-github.com/shiftstack/bugwatcher v0.0.0-20251205071009-9727de6198f9 h1:8V25j5xi6GOSKo4Dm4I8mF8647YNvZMnAPq71PvAsv8=
-github.com/shiftstack/bugwatcher v0.0.0-20251205071009-9727de6198f9/go.mod h1:iaqNk/cLO0/bHQe4djcDan8un1zSmZb39oDE1w49Rds=
 github.com/shiftstack/bugwatcher v0.0.0-20260320065400-fd0380bc1684 h1:yC9QtBsldkuSIZMS9SO9DRPJfCadNo6xGeXRFBUMO8s=
 github.com/shiftstack/bugwatcher v0.0.0-20260320065400-fd0380bc1684/go.mod h1:iaqNk/cLO0/bHQe4djcDan8un1zSmZb39oDE1w49Rds=
 github.com/trivago/tgo v1.0.7 h1:uaWH/XIy9aWYWpjm2CU3RpcqZXmX2ysQ9/Go+d9gyrM=

@@ -3,7 +3,7 @@ module github.com/shiftstack/ghira
 go 1.24.4
 
 require (
-	github.com/andygrunwald/go-jira v1.17.0
+	github.com/andygrunwald/go-jira v1.17.3
 	github.com/shiftstack/bugwatcher v0.0.0-20260320065400-fd0380bc1684
 )
 
