@@ -1,4 +1,4 @@
-# github.com/andygrunwald/go-jira v1.17.0
+# github.com/andygrunwald/go-jira v1.17.3
 ## explicit; go 1.21
 github.com/andygrunwald/go-jira
 # github.com/fatih/structs v1.1.0
